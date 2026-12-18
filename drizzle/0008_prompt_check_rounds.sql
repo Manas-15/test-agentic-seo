@@ -1,0 +1,1 @@
+ALTER TABLE "ai_prompt_checks" ADD COLUMN "round" text;

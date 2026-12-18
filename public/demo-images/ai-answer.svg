@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="An AI answer that cites a source">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5f3ff"/>
+      <stop offset="1" stop-color="#ddd6fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="140" y="110" width="920" height="92" rx="46" fill="#4f46e5"/>
+  <text x="185" y="166" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="600" fill="#ffffff">Which payroll tool works for small teams?</text>
+  <rect x="140" y="236" width="920" height="300" rx="28" fill="#ffffff"/>
+  <circle cx="192" cy="290" r="22" fill="#6366f1"/>
+  <path d="M184 290l6 6 12-14" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="232" y="298" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#0f1115">AI answer</text>
+  <rect x="190" y="330" width="760" height="18" rx="9" fill="#e5e7eb"/>
+  <rect x="190" y="366" width="820" height="18" rx="9" fill="#e5e7eb"/>
+  <rect x="190" y="402" width="600" height="18" rx="9" fill="#e5e7eb"/>
+  <rect x="190" y="450" width="330" height="48" rx="24" fill="#eef2ff"/>
+  <circle cx="218" cy="474" r="9" fill="#4f46e5"/>
+  <text x="240" y="482" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#3730a3">Source: your product guide</text>
+</svg>

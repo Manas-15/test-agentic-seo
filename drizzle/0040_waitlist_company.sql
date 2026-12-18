@@ -1,0 +1,1 @@
+ALTER TABLE "waitlist_entries" ADD COLUMN "company" text DEFAULT '' NOT NULL;

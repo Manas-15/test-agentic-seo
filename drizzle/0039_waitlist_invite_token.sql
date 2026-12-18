@@ -1,0 +1,1 @@
+ALTER TABLE "waitlist_entries" ADD COLUMN "invite_token_hash" text;

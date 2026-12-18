@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "crmleaf": {
+      "type": "http",
+      "url": "https://mcp.crmleaf.com/mcp"
+    }
+  }
+}

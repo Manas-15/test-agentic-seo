@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Publishing checklist">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ecfeff"/>
+      <stop offset="1" stop-color="#a5f3fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="200" y="110" width="800" height="410" rx="28" fill="#ffffff"/>
+  <text x="250" y="185" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#0f1115">Publishing checklist</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#1f2937">
+    <circle cx="275" cy="245" r="20" fill="#10b981"/>
+    <path d="M265 245l7 7 13-14" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="315" y="256">Research the questions buyers ask</text>
+    <circle cx="275" cy="320" r="20" fill="#10b981"/>
+    <path d="M265 320l7 7 13-14" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="315" y="331">Write and check every claim</text>
+    <circle cx="275" cy="395" r="20" fill="#10b981"/>
+    <path d="M265 395l7 7 13-14" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="315" y="406">Add an image and a clear call to action</text>
+    <circle cx="275" cy="470" r="20" fill="none" stroke="#0891b2" stroke-width="4"/>
+    <text x="315" y="481">Publish and measure again</text>
+  </g>
+</svg>

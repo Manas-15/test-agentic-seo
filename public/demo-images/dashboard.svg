@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Dashboard chart">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eef2ff"/>
+      <stop offset="1" stop-color="#c7d2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="150" y="120" width="900" height="390" rx="24" fill="#ffffff"/>
+  <text x="200" y="185" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#0f1115">Mention rate by week</text>
+  <text x="200" y="222" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#6b7280">ChatGPT and Gemini, last 8 weeks</text>
+  <line x1="200" y1="450" x2="1000" y2="450" stroke="#e5e7eb" stroke-width="2"/>
+  <line x1="200" y1="370" x2="1000" y2="370" stroke="#f3f4f6" stroke-width="2"/>
+  <line x1="200" y1="290" x2="1000" y2="290" stroke="#f3f4f6" stroke-width="2"/>
+  <rect x="235" y="380" width="56" height="70" rx="8" fill="#a5b4fc"/>
+  <rect x="330" y="356" width="56" height="94" rx="8" fill="#a5b4fc"/>
+  <rect x="425" y="338" width="56" height="112" rx="8" fill="#818cf8"/>
+  <rect x="520" y="310" width="56" height="140" rx="8" fill="#818cf8"/>
+  <rect x="615" y="296" width="56" height="154" rx="8" fill="#6366f1"/>
+  <rect x="710" y="262" width="56" height="188" rx="8" fill="#6366f1"/>
+  <rect x="805" y="236" width="56" height="214" rx="8" fill="#4f46e5"/>
+  <rect x="900" y="214" width="56" height="236" rx="8" fill="#4338ca"/>
+  <polyline points="263,380 358,356 453,338 548,310 643,296 738,262 833,236 928,214" fill="none" stroke="#f59e0b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="928" cy="214" r="9" fill="#f59e0b"/>
+  <rect x="790" y="150" width="190" height="44" rx="22" fill="#ecfdf5"/>
+  <text x="815" y="179" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#047857">+38% this month</text>
+</svg>
