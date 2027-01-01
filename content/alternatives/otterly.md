@@ -18,365 +18,260 @@ faq: [{"q": "What is the best Otterly.AI alternative?", "a": "For tracking only,
 
 ![Otterly AI Alternatives for Teams That Publish Pages](/blog/otterly/image-1.png)
 
-## TL;DR
+If you want Otterly.AI alternatives, ask who writes and checks the pages after the report. AgenticSEO is one option if you want pages written, checked and handed over to publish, not only AI mention reports. Trackers that only report suit teams that already have writers and editors. For a 4-person team that must publish, the deciding question is who writes and checks the pages.
 
-Looking for otterly.ai alternatives? Pick by the gap you need to close.
+Updated January 1, 2027.
 
-- Stay with [Otterly.AI](https://otterly.ai) if you mostly need AI answer reports and already have writers.
-- Look at [Peec AI](https://peec.ai), [HubSpot AEO Grader](https://www.hubspot.com/aeo-grader) or [Wellows](https://wellows.com) if you want another tracker. Check the vendor for features and prices.
-- Pick AgenticSEO if your gap is pages, not reports. Start on the Free plan with 50 credits, valid for 7 days from sign-up.
+[Otterly.AI](https://otterly.ai) is one AI visibility tool. It shows whether AI answers name your brand when buyers ask for a recommendation. Many teams get that far and then stall. The report shows the gap, but nobody has the time to write the page that closes it.
 
-AgenticSEO is one option if you want pages written, checked and handed over to publish, not only AI mention reports. Trackers that only report fit teams that already have writers. For a 4-person team that must publish, the question is who writes and checks the pages. Free sign-up is through a waitlist right now. [See the Free plan and current plans](https://www.agenticseo.tools/pricing).
+This guide is for a marketing lead who runs a small team. You may already use a tracker, or you may be about to buy one. Either way, you want to know which Otterly.AI alternative also helps you produce pages. You can see the [Free plan and current plans](https://www.agenticseo.tools/pricing) in one place, and the sections below show how to judge the options.
 
-Many AI visibility trackers report where AI names your rivals. Check the vendor to see whether one also writes the page.
+## Short answer: which Otterly.AI alternative should you pick?
 
-This guide helps you pick the right tool for a small team that has to publish. Otterly.AI is a fair choice for many teams, and this page shows where the two options differ.
+Pick the tool that covers the gap you actually have. If your gap is pages, not reports, AgenticSEO is worth testing. If you already have writers and editors, a tool that only tracks may be enough. Check each vendor's site for its engines, plans and prices before you decide.
 
-![Cover for the article Otterly AI Alternatives for Teams That Publish Pages](/blog/otterly/image-2.png)
+AgenticSEO checks ChatGPT (with web search) and Gemini (with Google Search). It finds prompts where an AI names a rival instead of your brand. Each gap becomes a ticket. AI agents write a brief and a draft, and a QA gate checks every claim against your approved facts. You review the page and decide what goes live.
 
-## Short answer: which Otterly AI alternative should you pick?
+Choose AgenticSEO if your main problem comes after the report. It fits teams that use ChatGPT and Gemini as their main AI engines.
 
-Pick a report-only tracker if you already have writers and only need the numbers. Pick a tool that writes, checks and hands over pages if your gap is content. AgenticSEO fits the second case. It checks ChatGPT and Gemini today.
-
-### Consider switching if
-
-- You want a tool that writes, checks and hands over the pages that fix your gaps.
-- Nobody on your team has time to write a page after each report.
-- ChatGPT and Gemini are the AI engines your buyers use.
-
-### Stay with [Otterly.AI](https://otterly.ai) if
-
-- You need an AI engine that AgenticSEO does not check. Check the vendor for its list.
-- Your writers already handle the pages, and you mostly want reports.
-
-## What GEO means for this comparison
-
-GEO means generative engine optimization. It is the work of getting your brand named or cited in AI answers from ChatGPT, Gemini and Google AI Overviews. AgenticSEO checks ChatGPT and Gemini only, so it covers part of that work. For the wider idea, read the [GEO guide](https://www.agenticseo.tools/blog/what-is-generative-engine-optimization).
+Look elsewhere if you need an engine AgenticSEO does not check today. Perplexity and Google AI Overviews are two examples. Ask [Otterly.AI](https://otterly.ai) and every other vendor which engines their plans cover.
 
 ## AI visibility tracker for small teams: what a 4-person team needs
 
-A 4-person team needs three jobs covered: checking prompts, writing the page and publishing it. A report covers only the first job. Give each job one owner before you buy.
+A 4-person marketing team has three jobs to cover: watching AI answers, writing the page and publishing it. A report covers only the first job. If nobody owns the other two, the gap stays open.
 
-- **Prompt checker.** Watches the questions buyers ask AI tools, and where the answers name your rivals.
-- **Writer or briefer.** Turns a gap into a brief or draft, then checks its claims against your approved facts.
-- **Publisher.** Reads the final page and puts it live.
+Here is one way to split the work. Your team may be set up differently, and one person may hold two roles.
 
-AI output can be wrong, so one person should review every draft before it goes live.
+- **Prompt owner:** checks the buyer prompts each week and notes which rival is named.
+- **Page owner:** writes the page, or briefs a writer who does.
+- **Reviewer:** checks facts, claims and brand voice before anything goes live.
+- **Publisher:** puts the approved page on your site.
 
-## A weekly routine for a 4-person team
+Write a name next to each role. If a role has no name, that part of the loop is not running, whatever tool you use.
 
-A weekly routine keeps the three jobs moving. Give each job one owner and one day to finish it. Treat the schedule below as a starting point to test, not a promise of results.
+A report can tell you that a rival was named for a prompt such as "which invoicing tool should a small team use." It does not answer that prompt on your site. Someone still has to draft the answer, check each claim and get it live.
 
-- **Monday, prompt checker.** Review the new prompt gaps from the latest check. Pick the two or three that match questions your buyers ask.
-- **Tuesday and Wednesday, writer.** Turn each chosen gap into a brief or draft. AgenticSEO can write the first draft. A person still checks every claim against your approved facts.
-- **Thursday, reviewer.** Read each draft in the review queue. Leave notes, or approve it.
-- **Friday, publisher.** Publish approved pages to WordPress, to a GitHub repository by pull request, or by hand.
+Time is usually the real limit for a team this size. Plan the hours before you plan the budget. A tool that adds reports but no pages adds work for the page owner.
 
-The routine works only if the roles stay fixed. When nobody owns the review step, drafts wait and the gap stays open. Four people can cover all three jobs with clear owners. Think of this as a team habit, not a tool feature.
+Where AgenticSEO fits: it covers the prompt checks, the draft and the QA gate. Your reviewer still signs off. AI output can be wrong, so review every page before it goes live.
 
-## Otterly AI vs AgenticSEO: what differs
+Where a tracker alone fits: if you already have a writer and an editor, a tool that only reports can cover the prompt owner's job. You would not pay for writing you do not need.
 
-AgenticSEO tracks AI answers, then turns the gaps into pages that go through a QA gate. Where a cell says Check the vendor, confirm it on the vendor's site.
+If you work alone, read [cheap AI visibility trackers for solopreneurs](https://www.agenticseo.tools/blog/cheap-ai-visibility-trackers-for-solopreneurs) for a budget view.
 
-| Feature | [Otterly.AI](https://otterly.ai) | AgenticSEO |
-| --- | --- | --- |
-| Checks ChatGPT answers | Check the vendor | Yes, with web search |
-| Checks Gemini answers | Check the vendor | Yes, with Google Search |
-| Checks other AI engines | Check the vendor | Not checked today |
-| Checks each prompt several times | Check the vendor | Yes |
-| Writes pages with a QA gate | Check the vendor | Yes |
-| Publishing options | Check the vendor | WordPress (as a draft or live), GitHub pull request, or by hand |
-| Site limit on the Free plan | Check the vendor | Any number of sites |
-| Weekly site audits and daily Search Console trends | Check the vendor | Starter and Pro only, not Free |
-| AI cost | Check the vendor | Included in the plan. No AI key and no separate AI bill. |
-| Entry price | Check the vendor | Free $0. Starter $49 per month. Pro $69 per month. |
+Before you compare tools, answer four questions:
 
-Prices are in USD before tax. Taxes may be added where the law requires.
+- Who writes the page after a gap shows up?
+- Who checks the claims before anything is published?
+- Where does the page go live?
+- How many prompts does the team need to check each month?
 
-Some AI visibility tools track more engines than AgenticSEO does today. If you need another engine, check the vendor for its full list before you decide.
+Answer these first, then compare prices. A cheap tracker that leaves the writing to you can cost more in hours than a tool that does more.
+
+## Otterly.AI vs AgenticSEO: what differs
+
+The main difference is what happens after the report. AgenticSEO tracks ChatGPT and Gemini, turns gaps into tickets and moves drafts through a QA gate. [Otterly.AI](https://otterly.ai) is a separate tool with its own engines, plans and prices. Check its site for current details.
+
+**Engines.** AgenticSEO checks ChatGPT (with web search) and Gemini (with Google Search). It does not check other AI engines today. If your buyers use other engines, that gap is real, and it may decide the choice for you.
+
+**Output.** AgenticSEO creates answer-first pages with a TL;DR, direct answers, approved product facts, images and a call to action. A QA gate checks reading level, search basics, structure, links, brand voice and every claim against approved facts. A failed check means a rewrite. Only QA-passed drafts are published.
+
+**Publishing.** AgenticSEO publishes to WordPress (as a draft or live), by pull request to a GitHub repository, and by hand. A review queue holds pages for approval before they go live. You own your content and decide what to publish.
+
+**Search data.** AgenticSEO connects to Google Search Console, Google Analytics 4, PostHog and DataForSEO. Weekly site audits and daily Search Console trends are included in Starter and Pro, not in Free. See the [pricing page](https://www.agenticseo.tools/pricing) for the current features of each plan.
+
+**AI cost.** The AI is included in every plan. There is no AI key to set up and no separate AI bill. When you compare totals, ask each vendor whether AI usage is billed on top of the plan price.
+
+Some teams should pick the other tool. If you need an engine AgenticSEO does not check, that tool may fit better. Read its site first, and check its current list of engines before you sign up for anything.
 
 ## What happens after the report
 
-AgenticSEO moves from a report to a finished page in five steps. It measures again each week.
+After the report, AgenticSEO runs the same loop every week. It finds prompts, asks the AI, turns gaps into tickets, writes and checks pages, and then measures again. You approve what goes live.
 
-1. It finds prompts using demand from Google volume and Search Console impressions.
-2. It checks each prompt several times, and records who is named and who is cited.
-3. It puts prompt gaps and Google keyword gaps from Search Console and DataForSEO into one ticket queue.
-4. It writes an answer-first draft. The QA gate checks reading level, SEO, structure, links, brand voice and every claim against your approved facts.
-5. It holds the page in the review queue. You publish to WordPress, to a GitHub repository by pull request, or by hand.
+1. **Find prompts.** AgenticSEO finds prompts using demand from Google volume and Search Console impressions. That points you to questions buyers actually ask.
+2. **Ask the AI.** Each prompt is run several times when checked. The results record who is named, who is cited and your share against named competitors.
+3. **Turn gaps into tickets.** A prompt where a rival is named and your brand is not becomes a ticket. Google keyword gaps from Search Console and DataForSEO join the same queue.
+4. **Write and check.** The writer creates an answer-first page with direct answers, approved product facts, images and a call to action. The QA gate checks it. A failed check means a rewrite.
+5. **Publish and measure again.** Pages wait in the review queue until you approve them. Only QA-passed drafts are published. After a page goes live, AgenticSEO measures again each week.
 
-A failed QA check means a rewrite. Only QA-passed drafts are published. Writing one new article costs 10 credits.
+The loop does not promise results. AgenticSEO does not guarantee that ChatGPT or Gemini will name or cite your business. AI answers change between runs, so one check is never the full picture.
 
-## A worked example: one prompt gap to a live page (sample data)
+## Where your finished pages go
 
-Here is one gap from start to finish. The prompt, runs and brands below are sample data, not real results. The sample data covers six runs of one prompt: "best AI visibility tool for a small marketing team." For each run, it records whether Brand A is named, whether Brand A is cited, and whether Brand B is named.
+Finished pages go to one of three places: WordPress, a GitHub repository or your own site. You choose the place, and you decide what goes live.
 
-**Step 1: Find the gap.** Brand B is named in runs 1, 2 and 5. That is 3 of 6 runs, so its competitor share is 50%. Brand A is named in runs 3 and 6 and cited in neither. That gives Brand A a mention rate of 33%, because 2 of 6 runs name or cite it. The gap joins the ticket queue with the Google keyword gap from Search Console.
+AgenticSEO publishes to WordPress, as a draft or live. It can also open a pull request to a GitHub repository. You can always publish by hand, by copying the approved page into your own site.
 
-**Step 2: Write the draft.** The writer builds an answer-first page. It has a TL;DR, a direct answer, your approved facts, images and a call to action. A new article costs 10 credits.
+A review queue holds each page until you approve it. Only QA-passed drafts are published. AI output can still be wrong, so read every page before it goes live.
 
-**Step 3: Run the QA gate.** The gate checks reading level, SEO, structure, links, brand voice and every claim against your approved facts. A failed check means a rewrite. Only QA-passed drafts move on.
+Review links help a team move a draft to a reviewer. A reviewer can read and comment on the draft without an account. You can revoke a review link at any time. You are responsible for who you share it with, so send links only to people you trust.
 
-**Step 4: Review.** The page sits in the review queue. A reviewer reads it and adds notes. The draft is revised with those notes, and that revision is free.
+For a 4-person team, this split works well. The page owner sends the draft by review link. The reviewer approves it. The publisher moves it to WordPress, GitHub or your site. For setup steps, read the [app overview](https://www.agenticseo.tools/docs/app/overview).
 
-**Step 5: Publish.** Post the page to WordPress as a draft or live. You can also open a pull request to your GitHub repository, or publish by hand.
+## How AI mention rate is counted
 
-**Step 6: Check again.** The next weekly check runs the same prompt again. You can compare that prompt over time, run by run. The page is only one part of the change. The check tells you what the answers did, not what caused them.
+The counts in this section follow the definitions below. The worked example uses sample data, not results for a real brand.
 
-## Review and brand safety rules
+Some of these terms sound alike, so here is each one with a plain meaning:
 
-You control what goes live. Every page waits in the review queue until someone approves it. Brand safety rules keep the drafts on your facts.
+- **Run:** one time you send a prompt to an AI engine.
+- **Mention:** an AI answer names your brand.
+- **Citation:** an AI answer links to one of your pages.
+- **Mention rate:** the runs that name or cite you, divided by the total runs.
+- **Cited runs:** runs in which the answer links to your site. This is a stricter count than mentions.
+- **Competitor share:** how often each rival appears for the same prompt, as a share of runs.
+- **Cited domains:** the other websites an AI answer uses as sources.
 
-You set the brand safety rules. They cover your approved facts, the claims a page must never make, and the phrases to avoid. The QA gate checks each draft against your approved facts before you publish.
+Take one prompt: "which invoicing tool should a small team use." Suppose the prompt is run 10 times. The table below shows sample data for two brands.
 
-A review link lets someone read a draft and leave comments without an account. You can revoke a review link at any time. This helps when a colleague or an outside expert needs to read one page.
+| Brand (sample data) | Runs named or cited | Cited runs | Share of runs |
+|---|---|---|---|
+| Brand A (your brand) | 5 of 10 | 2 of 10 | 50%, mention rate |
+| Brand B (a rival) | 8 of 10 | 3 of 10 | 80%, competitor share |
 
-AI output can be wrong. Read every draft before it goes live, even after the QA gate passes. You own your content and decide what to publish.
+Brand A is your brand in this example. It is named or cited in 5 of 10 runs, so its mention rate is 50%. Only 2 of the 10 runs link to Brand A's site, so its cited runs count is 2.
 
-## How mention rate is counted
+Brand B is a rival. It is named or cited in 8 of 10 runs, so its competitor share for this prompt is 80%. It is cited in 3 of the 10 runs.
 
-Mention rate shows how often AI answers name or cite your brand across several runs. One answer can go either way, so a single run is not enough. Here is what each term means.
+The gap is clear. Brand B shows up in most runs, and Brand A shows up in half. That gap becomes a ticket. One run can differ from the next, so compare several weeks before you judge a change.
 
-- **Run:** One time you send a prompt to an AI engine.
-- **Mention:** An AI answer names your brand.
-- **Citation:** An AI answer links to one of your pages.
-- **Mention rate:** The share of runs in which the answer names or cites your brand. That is the runs that name or cite you, divided by total runs.
-- **Cited runs:** Runs in which the answer links to your site. This is a stricter count than mentions.
-- **Competitor share:** How often each rival appears for the same prompt, as a share of runs.
+## What to look for in a weekly AI visibility report
 
-The table below is sample data. Brand A and Brand B are sample brands, not real companies. Each row is one run of the same prompt. The last column counts a run for Brand A when Brand A is named or cited.
+A useful weekly report shows who is named, who is cited and how often each rival appears. Those numbers tell you which prompt to act on first. Ask each vendor to show you a sample report before you buy.
 
-| Run (sample data) | Brand A named | Brand A cited | Brand B named | Brand A named or cited |
-| --- | --- | --- | --- | --- |
-| 1 | Yes | No | Yes | Yes |
-| 2 | Yes | No | No | Yes |
-| 3 | Yes | Yes | Yes | Yes |
-| 4 | No | No | Yes | No |
-| 5 | No | No | Yes | No |
-| 6 | No | No | Yes | No |
-| 7 | No | Yes | No | Yes |
-| 8 | No | No | Yes | No |
-| 9 | No | No | No | No |
-| 10 | No | No | Yes | No |
+Start with the prompt list. A prompt where a rival is named and your brand is not is the clearest gap. Put those prompts at the top of your list, because they point to a page you can write this week.
 
-Brand A is named or cited in 4 of 10 runs (runs 1, 2, 3 and 7). That gives Brand A a mention rate of 40%. Brand A is cited in 2 runs (runs 3 and 7), so its cited runs count is 2.
+Next, look at names and links separately. A brand can be named in an answer without being cited, and it can be cited in a run without a name stated. Keep the two counts apart so you do not mix them up.
 
-Brand B is named in 7 of 10 runs. Its competitor share is 70%.
+Then check competitor share. If one rival appears in most runs for a prompt, that rival is named most often for now. Your page needs to give the buyer a clear reason to consider your brand.
 
-Other tools count these terms in their own way. Their numbers will not match this table exactly.
+Check whether the report lists cited domains. Read them before you write, because they show where your page has to compete. Not every tool shows them, so ask before you buy.
 
-## AI visibility tools comparison: top Otterly AI alternatives
+Finally, look at change over time. A single week can mislead you. Compare several weeks, and write down what you changed on your site between them.
 
-These tools sit in the same category as Otterly.AI. Pricing for every tool except AgenticSEO reads Check the vendor, because plans change.
+## Questions to ask before you buy any AI visibility tool
 
-| Tool | Focus | Pricing |
-| --- | --- | --- |
-| [AgenticSEO](https://www.agenticseo.tools/pricing) | Checks ChatGPT and Gemini, then writes, checks and hands over pages | Free $0. Starter $49 per month. Pro $69 per month. Billed monthly. |
-| [Peec AI](https://peec.ai) | Check the vendor | Check the vendor |
-| [HubSpot AEO Grader](https://www.hubspot.com/aeo-grader) | Check the vendor | Check the vendor |
-| [Semrush AI Toolkit](https://www.semrush.com/ai-toolkit/) | Check the vendor | Check the vendor |
-| [Wellows](https://wellows.com) | Check the vendor | Check the vendor |
-| [Writesonic](https://writesonic.com) | Check the vendor | Check the vendor |
-| [Scrunch](https://scrunch.com) | Check the vendor | Check the vendor |
-| [Profound](https://www.tryprofound.com) | Check the vendor | Check the vendor |
-| [AthenaHQ](https://athenahq.ai) | Check the vendor | Check the vendor |
-| [Ahrefs Brand Radar](https://www.ahrefs.com) | Check the vendor | Check the vendor |
+Ask each vendor these five questions. The answers show whether the tool stops at a report or helps you ship a page. Write the answers down side by side.
 
-### [AgenticSEO](https://www.agenticseo.tools/pricing)
+1. Which AI engines do you check, and how do you check them?
+2. Do you write a page for each gap, or only show the gap?
+3. Who checks the claims before a page goes live?
+4. Where does a finished page go: WordPress, GitHub or your own site?
+5. Do your plan limits cover prompt checks, articles, sites or all three?
 
-Fits teams that want ChatGPT and Gemini checks, plus pages written, checked and handed over. Drawback: it checks only ChatGPT and Gemini today.
+Watch for vague answers. If a vendor cannot name its engines, ask again in writing. If the answer to question two is no, your writer still starts from zero on every gap.
 
-### [Peec AI](https://peec.ai)
+## AI visibility tools comparison: what to check in each option
 
-Fits teams comparing AI visibility tools. Drawback: check whether it writes pages. Check the vendor for features and terms.
+Compare each option on five points: which AI engines it checks, whether it writes pages, where it publishes, its plan limits and its total monthly cost. Prices and plans change, so check each vendor's site on the day you decide.
 
-### [HubSpot AEO Grader](https://www.hubspot.com/aeo-grader)
+Other names in this category include [Peec AI](https://peec.ai), [Profound](https://www.tryprofound.com), [AthenaHQ](https://athenahq.ai), [Scrunch](https://scrunch.com), [Writesonic](https://writesonic.com) and [Semrush AI Toolkit](https://www.semrush.com/ai-toolkit/). This page does not list their features or prices. We have not checked those details for this page, so check the vendor for each one.
 
-Fits teams that want a quick first look before buying a tool. Drawback: check what it tracks and how often. Check the vendor for features and terms.
+Run the same test on each name. Put the same three prompts into each tool and write down what you get. Note whether you receive a report only, or a draft and a next step.
 
-### [Semrush AI Toolkit](https://www.semrush.com/ai-toolkit/)
-
-Fits teams that already use Semrush. Drawback: check whether the wider suite is more than you need. Check the vendor for features and terms.
-
-### [Wellows](https://wellows.com)
-
-Fits teams comparing AI visibility tools. Drawback: check how much review its output needs. Check the vendor for features and terms.
-
-### [Writesonic](https://writesonic.com)
-
-Fits teams comparing AI visibility tools. Drawback: unknown until you check. Check the vendor for what it includes, including any writer and how much review it needs.
-
-### [Scrunch](https://scrunch.com)
-
-Fits teams comparing AI visibility tools. Drawback: check what it includes and how you approve its output. Check the vendor for features and terms.
-
-### [Profound](https://www.tryprofound.com)
-
-Fits teams comparing AI search tools. Drawback: check whether it suits a small team. Check the vendor for features and terms.
-
-### [AthenaHQ](https://athenahq.ai)
-
-Fits teams comparing AI visibility tools. Drawback: check what you must approve before anything goes live. Check the vendor for features and terms.
-
-### [Ahrefs Brand Radar](https://www.ahrefs.com)
-
-Fits teams that already use Ahrefs for SEO data. Drawback: check whether it covers the engines and prompts you need. Check the vendor for features and terms.
+Pay attention to the handoff. A tool that ends at the report leaves the writing to your team. A tool that writes pages still needs a reviewer before anything goes live. Plan for that either way.
 
 ## Which AgenticSEO plan fits
 
-Use the Free plan to test AgenticSEO on your own prompts. Choose Starter for one business or a few sites, and Pro if your team publishes every week. Free sign-up is through a waitlist right now. [See the Free plan and current plans](https://www.agenticseo.tools/pricing).
+The Free plan is for trying AgenticSEO. Starter suits one business or a few sites. Pro suits teams that publish every week. All plans include the AI, and the paid plans are billed monthly.
 
-**Free: $0.** Free forever, with no card and any number of sites. It gives 50 credits, given once and valid for 7 days from sign-up. That equals 50 prompt checks or 5 articles. It includes ChatGPT and Gemini prompt checks, a QA gate on every article, and publishing to WordPress or by hand. After 7 days, you must choose a paid plan to keep going.
+The Free plan costs $0 and needs no card. It allows any number of sites. It includes ChatGPT and Gemini prompt checks, a QA gate on every article, and publishing to WordPress or by hand. It gives 50 credits, given once and valid for 7 days from sign-up. After those 7 days, you must choose a paid plan to keep going.
 
-**Starter: $49 per month, billed monthly.** For one business or a few sites. It gives 150 credits a month, equal to 150 prompt checks or 15 articles.
+Free sign-up currently runs through a waitlist, so the button reads "Join the waitlist." Check the [pricing page](https://www.agenticseo.tools/pricing) for the current status before you plan your week.
 
-**Pro: $69 per month, billed monthly.** For teams that publish every week. It gives 300 credits a month, equal to 300 prompt checks or 30 articles. That is twice the Starter credits.
+Starter costs $49 per month, billed monthly. It gives 150 credits a month, equal to 150 prompt checks or 15 articles. It includes any number of sites, weekly site audits and daily Search Console trends.
 
-Credits are one pool for all sites and features, and they do not roll over. Paid plans renew automatically until you cancel. Prices are in USD before tax. Read the [refund terms](https://www.agenticseo.tools/legal/refunds) for the 14-day money-back period on your first payment.
+Pro costs $69 per month, billed monthly. It gives 300 credits a month, equal to 300 prompt checks or 30 articles. That is twice the Starter credits. It includes everything in Starter, and the pricing page marks it as recommended.
+
+Credits work as one pool for all sites and features. Checking one prompt in ChatGPT and Gemini costs 1 credit. Writing one new article costs 10 credits. Keyword research and site audits are free in credits. Credits do not roll over, and each monthly renewal resets the balance to the plan's credits.
+
+Sample math can help. Suppose a team checks 100 prompts and writes 5 articles in one month. Prompt checks use 100 credits, and 5 articles use 50 credits. That is 150 credits in total. On Starter, the team uses all 150. On Pro, 150 of the 300 credits go unused, and they do not roll over. This is sample math, not a forecast of your usage.
+
+Prices are in USD and before tax. Taxes such as VAT, GST or sales tax may be added where the law requires. The first payment has a 14-day money-back period. Other payments are not refundable unless the law says otherwise. Read the [refund policy](https://www.agenticseo.tools/legal/refunds) before you pay.
+
+You can cancel any time in your account. The plan stays active until the end of the period you already paid for. Read the [terms of service](https://www.agenticseo.tools/legal/terms) for the full rules.
+
+## How to switch from Otterly.AI
+
+Switching takes a few steps. Export your prompts, rebuild your competitor list, connect Search Console and run one baseline week. Keep your current tool until the new numbers make sense to you.
+
+1. **Export your prompts.** Copy every prompt you track in [Otterly.AI](https://otterly.ai) into a spreadsheet. Otterly plan details are on the vendor's site.
+2. **Sort by buying intent.** Put first the prompts a buyer types before choosing a tool.
+3. **Rebuild your competitor list.** Add the same competitor domains you track today.
+4. **Connect Search Console.** AgenticSEO uses Search Console data for demand and for weekly site audits.
+5. **Choose a plan.** The AI is included, so there is no key to add. If you start on Free, your 50 credits are valid for 7 days from sign-up.
+6. **Run one baseline week.** Write down each prompt's mention rate. Your numbers will not match your old tool exactly, because engines and methods differ.
+7. **Cancel the old tool when you are sure.** Keep it a little longer if you still need an engine AgenticSEO does not check.
+
+Hit a snag during setup? [Contact support](https://www.agenticseo.tools/support). The team replies by email at support@agenticseo.tools.
+
+## Drawbacks of AgenticSEO
+
+AgenticSEO is not the right fit for every team. It checks only ChatGPT and Gemini. It does not guarantee that either engine will name or cite your business. You still review each page before it goes live.
+
+- **Engines.** ChatGPT and Gemini only. Google AI Overviews and Perplexity are not checked today.
+- **No guarantees.** AI answers change between runs, so no tool can promise a mention or a citation.
+- **Review.** AI output can be wrong. Someone on your team must check it before it goes live.
+- **Credits.** Credits are one pool and do not roll over. Many prompt checks plus articles can use them up fast.
+- **Audits.** Weekly site audits work from Search Console data. They compare the last 28 days with the 28 days before.
+- **Free sign-up.** The Free plan currently runs through a waitlist.
+
+Pick another tool if your main need is a report on engines AgenticSEO does not check. Pick another tool if you already trust your publishing workflow and only want the numbers. Neither choice is wrong. The right pick depends on the gap you have.
+
+## Where GEO fits in your plan
+
+GEO means generative engine optimization: getting your brand named or cited in AI answers from ChatGPT, Gemini and Google AI Overviews. Many teams start with a tracker, then look for a way to change the pages behind each gap. Read the [GEO guide](https://www.agenticseo.tools/blog/what-is-generative-engine-optimization) for the basics before you compare tools.
+
+AgenticSEO checks ChatGPT and Gemini only. That means it covers part of GEO, not all of it. Google AI Overviews are not in its checks today.
+
+If you want a plain start, read [why ChatGPT does not mention your business](https://www.agenticseo.tools/blog/why-chatgpt-does-not-mention-your-business) before you set up your first prompts.
+
+## Mistakes to avoid when you compare tools
+
+Teams make the same few mistakes when they compare or switch tools. Watch for these.
+
+**Comparing the entry price only.** Look at the limits too: credits, sites, engines and what happens after the report. AgenticSEO's Free plan costs $0, but its 50 credits are valid for 7 days.
+
+**Trusting one check.** AI answers change between runs. Look at several weeks before you decide.
+
+**Skipping the page owner.** If nobody owns the page, the gap stays open, no matter how many reports you receive.
+
+**Ignoring your buyers' engines.** List the AI engines your buyers use. Then check whether each tool covers them.
+
+**Forgetting the review step.** Every page needs a human check before it goes live. Build that step into your week.
+
+## A one-week test on your own prompts
+
+Run three of your own prompts through each tool you are comparing this week. Write down who is named, who is cited and what happens next. That tells you more than a demo with generic prompts.
+
+1. Pick three prompts that buyers really ask. Use questions from sales calls, support emails or chat logs.
+2. Run each prompt in each tool, or let the tool run it for you.
+3. Write down which brands are named or cited, and whether a rival appears.
+4. Check the next step. Do you get a draft, a ticket or only a chart?
+5. Ask who on your team would take that next step.
+
+On AgenticSEO, checking one prompt costs 1 credit. Three prompts use 3 of your Free credits, and those credits last 7 days from sign-up. For a simple check of one business, read [how to check if ChatGPT recommends your business](https://www.agenticseo.tools/blog/check-if-chatgpt-recommends-your-business).
 
 ## A sample month for a 4-person team
 
-This section uses sample data, not a benchmark for your team. It shows how credits add up for one month of work.
+Here is one sample month. It shows how credits add up for a team that checks prompts and publishes pages. The numbers are sample data, not a forecast of your usage.
 
-| Item (sample data) | Count | Credits each | Total credits |
-| --- | --- | --- | --- |
-| Prompt checks | 60 | 1 | 60 |
+Each prompt check costs 1 credit. Each new article costs 10 credits. Keyword research and site audits are free in credits.
+
+| Item (sample data) | Count | Credits per item | Credits used |
+|---|---|---|---|
+| Prompt checks | 120 | 1 | 120 |
 | New articles | 6 | 10 | 60 |
-| AI reviews of existing articles | 2 | 1 | 2 |
-| Total | | | 122 |
+| Total | | | 180 |
 
-Starter gives 150 credits a month, so 28 credits go unused. Credits do not roll over. Revising a draft with review notes is free, so it adds nothing to the total.
+At 180 credits, this team does not fit in Starter. Starter gives 150 credits a month. The team would be 30 credits short, and work that needs credits would wait until the next renewal.
 
-## Test the Free plan in your first week
+Pro gives 300 credits a month. The same month uses 180, so 120 credits are left over. Credits do not roll over, so those 120 go unused when the balance resets.
 
-Use the Free plan's 50 credits to test one site for seven days. Plan for about 20 prompt checks and one article. That uses 30 credits and leaves 20 for more checks.
-
-- **Day 1: Join the waitlist.** Free sign-up is through a waitlist right now. Add your site once you are in.
-- **Days 1 to 3: Run prompt checks.** Run about 20 prompts that your buyers might ask. Note which ones name your rivals.
-- **Days 3 to 5: Write one article.** Pick the gap that matters most. Read the QA result, then fix any failed check through a rewrite.
-- **Day 6: Review and publish.** Approve the draft in the review queue. Publish it by hand or to WordPress.
-- **Day 7: Decide.** Your Free credits are valid for 7 days from sign-up. After that, you must choose a paid plan to keep going.
-
-If the test shows a gap you can close, a paid plan can carry on the work. If it does not, you have spent nothing.
-
-## Otterly AI vs AgenticSEO: what each costs you in time
-
-A tracker saves time on checking prompts, not on writing pages. In AgenticSEO, each prompt check costs 1 credit and each new article costs 10 credits, from one shared pool.
-
-## Billing rules to know before you buy
-
-Paid plans are billed in advance, every month. They renew automatically until you cancel. Prices are in USD and before tax.
-
-Starter costs $49 per month and Pro costs $69 per month, both billed monthly. Taxes may be added where the law requires. The [pricing page](https://www.agenticseo.tools/pricing) shows the current features and limits of each plan. The pricing page at the time of purchase applies.
-
-You can cancel at any time. Your plan stays active until the end of the period you already paid for. Prices can change, but a new price applies only from the next renewal. You get at least 30 days' notice first.
-
-The first payment has a 14-day money-back period. Other payments are not refundable unless the law says otherwise. Read the [refund terms](https://www.agenticseo.tools/legal/refunds) before you pay.
-
-If a payment fails, AgenticSEO may retry it. It may also move your account to Free or suspend paid features until you pay. The [terms](https://www.agenticseo.tools/legal/terms) cover the account rules in full.
-
-## What happens when your credits run out
-
-Work that needs credits waits. Your articles and data stay visible. Credits come back on the next monthly renewal, or you can switch to a bigger plan.
-
-Credits are one pool. All your sites and every feature share them. They do not roll over, so each monthly renewal resets your balance to the plan's credits.
-
-Here is what uses credits. One prompt check costs 1 credit. One new article costs 10 credits, including its brief, draft, QA and rewrites. One AI review of an existing article costs 1 credit.
-
-Some work is free. Revising a draft with review notes, keyword research, site audits and Search Console daily pulls cost nothing. If an article stops before a draft is saved, its credits are returned.
-
-## Four mistakes small teams make with an AI visibility tool
-
-Most small teams lose time in the same few places. Each mistake starts with buying a report before deciding who acts on it. Check these four habits before you sign up for any tracker.
-
-### Buying a report with no writer
-
-A report shows the gap. It does not fill it. If nobody owns the page, the gap stays open for weeks. Name the person who writes or briefs each page before you start, even if that person is you.
-
-### Checking too few prompts
-
-One run of one prompt tells you very little. AI answers change between runs, so a single check can mislead you. Pick a short list of buyer questions, run each one several times, and check them again each week.
-
-### Skipping the review step
-
-AI output can be wrong, so a person should read every draft before it goes live. The QA gate checks reading level, SEO, structure, links, brand voice and claims against your approved facts. It does not replace your own read. A failed QA check means a rewrite, and only QA-passed drafts are published.
-
-### Forgetting that credits are shared
-
-Credits are one pool for all sites and features, and they do not roll over. A prompt check costs 1 credit. A new article costs 10 credits. Count both before you choose Starter or Pro, because a busy month can use up the pool early.
-
-Fix these four habits first. Then compare tools on the features that match your gap.
-
-## What should you look for in an Otterly AI alternative?
-
-Start with the gap, then check which AI engines the tool covers, how often it checks each prompt, what happens after the report and the total cost. AgenticSEO checks ChatGPT and Gemini today, and the AI is included in the plan price.
-
-Ask each vendor these questions in writing. Ask AgenticSEO too.
-
-## Questions to ask any tracker before you buy
-
-Ask every tool on your list the same six questions. Get the answers in writing. Here is how AgenticSEO answers them, using only approved facts.
-
-1. **Which AI engines do you check?** AgenticSEO checks ChatGPT (with web search) and Gemini (with Google Search).
-2. **How many times is each prompt run?** AgenticSEO runs each prompt several times when it is checked.
-3. **Does the tool write the page, or only report?** AgenticSEO writes answer-first pages, runs a QA gate and holds each page for review.
-4. **Who approves a page before it goes live?** In AgenticSEO, the review queue holds each page until it is approved.
-5. **Where does the page go?** WordPress (as a draft or live), a GitHub repository by pull request, or by hand.
-6. **What does a normal month cost?** Starter is $49 per month and Pro is $69 per month, billed monthly. Credits are shared across all sites.
-
-For other tools, ask the same questions and check the vendor's own answers. Write the answers down before you compare prices.
-
-## Where AgenticSEO does not fit
-
-AgenticSEO is a poor fit if you need AI engines beyond ChatGPT and Gemini. It is also a poor fit if you want a guarantee of a mention or a citation. It does not promise either one.
-
-- **Other engines.** It checks ChatGPT, with web search, and Gemini, with Google Search. Some AI visibility tools track more engines than that.
-- **Guaranteed results.** AgenticSEO does not guarantee that ChatGPT or Gemini will name or cite your business. AI answers change between runs.
-- **Review time.** You still review each page before it goes live. A draft is a starting point, not a finished page.
-- **Writers already in place.** If your writers handle every page now, a report-only tracker may suit you better.
-
-## How to switch from Otterly AI
-
-Switch in steps, and keep your current tool until you finish one baseline week in AgenticSEO.
-
-- **Export your prompts.** Write down the prompts you track in [Otterly.AI](https://otterly.ai). Check the vendor for export options.
-- **Rebuild your competitor list.** Add the same competitor domains in AgenticSEO.
-- **Connect Search Console.** AgenticSEO uses it to find prompts based on demand.
-- **Pick a plan.** Choose Free, Starter or Pro. The AI is included, so there is no key to add.
-- **Run a baseline week, then cancel.** Keep your old tool if you still need an engine AgenticSEO does not check.
-
-Otterly plan details are on the vendor's site. If you get stuck, [contact support](https://www.agenticseo.tools/support). Support replies by email.
+Two small changes would bring the month within Starter. The team could check 90 prompts instead of 120. Or it could write 3 articles instead of 6. Either change brings the total to 150. Count your own prompts and articles, then compare the [pricing page](https://www.agenticseo.tools/pricing) before you pick a plan.
 
 ## Pick the tool that fits your gap
 
-Choose by the gap, not the feature list. A tracker can do the job if you only lack numbers. Pick a tool that writes, checks and hands over pages if you lack pages.
+If your gap is the report, a tracker-only tool may be enough. If your gap is the page, test AgenticSEO. Start by checking the Free plan and current plans on the [pricing page](https://www.agenticseo.tools/pricing). Sign-up for the Free plan currently runs through a waitlist.
 
-See the [Free plan and current plans](https://www.agenticseo.tools/pricing). The Free plan gives 50 credits, valid for 7 days from sign-up. Free sign-up is through a waitlist right now, so decide after your first baseline week.
-
-Skip AgenticSEO if you need an AI engine besides ChatGPT and Gemini, or if your writers already handle the pages. If budget is your main limit, compare the plan prices above with the credits you expect to use each month.
-
-## FAQ
-
-### Which [Otterly AI](https://otterly.ai) alternative should you pick?
-
-It depends on your gap. If you need AI answer reports and already have writers, a tracker can fit. If you need pages written, checked and handed over, AgenticSEO is built for that job.
-
-### Does [Otterly.AI](https://otterly.ai) include Gemini?
-
-This page does not state Otterly.AI's engine list or add-on terms. Check the vendor for its current engines and plans before you buy.
-
-### Is AgenticSEO cheaper than [Otterly.AI](https://otterly.ai)?
-
-This page does not list Otterly.AI's prices, so it cannot make that comparison. Check the vendor. AgenticSEO's Free plan is $0. Starter is $49 per month and Pro is $69 per month, billed monthly, in USD before tax.
-
-### Does AgenticSEO track Perplexity?
-
-No. AgenticSEO checks ChatGPT (with web search) and Gemini (with Google Search). Some AI visibility tools track more engines than that, so check the vendor before you buy.
-
-### How long are Free plan credits valid?
-
-The Free plan gives 50 credits, given once. They are valid for 7 days from sign-up. After 7 days, you must choose a paid plan to keep going.
-
-### Can four people share one AgenticSEO account?
-
-Each account is for one person or organization. Login details must not be shared or resold without written agreement. For questions about your setup, [contact support](https://www.agenticseo.tools/support).
+Pick the plan that matches how many prompts and articles your team needs each month. Then run your own prompts before you commit. Questions first? [Contact support](https://www.agenticseo.tools/support).
